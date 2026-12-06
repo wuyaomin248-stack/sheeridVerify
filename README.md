@@ -1,3 +1,15 @@
+<!-- repository-notice:start -->
+> **本分支简介**：教学与研究验证流程工作台：本地 Web 界面、任务队列、表单交互与状态查询。
+>
+> **来源**：本仓库分支来自 [JenkinWoo/sheeridVerify](https://github.com/JenkinWoo/sheeridVerify)，保留 JenkinWoo 与贡献者署名；与 SheerID 或任何学校无官方隶属、认可或背书关系。
+>
+> **许可**：沿用 [ISC](LICENSE)，依赖与第三方平台适用各自许可和条款；教学研究用途说明不额外收窄 ISC 授权。
+>
+> **免责声明**：使用者须对真实资料及材料拥有使用权限，遵守平台资格规则和隐私要求，不伪造、冒用身份或骗取权益；工具不保证验证成功，流程请求可能提交个人信息，完整说明见 [DISCLAIMER.md](DISCLAIMER.md)。内容按“现状”提供，不作担保；保证排除与责任范围以适用法律及已有许可为准，不排除法定责任，也不增加与许可证冲突的限制。权利问题可通过[维护者 GitHub 主页](https://github.com/wuyaomin248-stack)联系。
+<!-- repository-notice:end -->
+
+---
+
 # sheeridVerify · 教学与研究验证流程工作台
 
 [![Tests](https://github.com/JenkinWoo/sheeridVerify/actions/workflows/ci.yml/badge.svg)](https://github.com/JenkinWoo/sheeridVerify/actions/workflows/ci.yml) [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D22.15-43853d)](https://nodejs.org/) [![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](LICENSE)
